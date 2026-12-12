@@ -108,7 +108,7 @@ h1 span {
   border-radius: 4px;
 }
 
-.profile-links, .paper-links, .other-projects, .site-footer, .site-footer nav {
+.profile-links, .paper-links, .site-footer, .site-footer nav {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -209,11 +209,6 @@ details p {
   font: 1rem/1.5 Georgia, "Times New Roman", serif;
 }
 
-.other-projects {
-  margin-top: 12px;
-  color: var(--muted);
-}
-
 .honors {
   list-style: none;
   padding: 0;
@@ -275,7 +270,7 @@ details p {
     font-size: 1rem;
   }
 
-  .profile-links, .paper-links, .other-projects {
+  .profile-links, .paper-links {
     column-gap: 14px;
   }
 
