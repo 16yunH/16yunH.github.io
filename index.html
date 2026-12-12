@@ -11,7 +11,6 @@
     <meta name="keywords" content="Yun Hong, Hong Yun, 洪运, robot learning, dexterous manipulation, robot inference, embodied AI systems, ManiMux, Shanghai Innovation Institute, Fudan University">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://16yunh.github.io/">
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 
     <!-- Open Graph -->
     <meta property="og:title" content="Yun Hong (洪运)">
@@ -64,28 +63,23 @@
   <body>
     <main class="page-shell">
       <header class="hero">
-        <div class="hero-copy">
-          <h1 class="name">Yun Hong <span lang="zh-CN">(洪运)</span></h1>
-          <p>
-            I am a B.S. candidate in Computer Science at <a href="https://www.fudan.edu.cn/">Fudan University</a> with an average grade of <strong>90/100</strong>, and a former exchange student at <a href="https://www.utexas.edu/">The University of Texas at Austin</a> (GPA: <strong>4.0/4.0</strong>).
-          </p>
-          <p>
-            Since November 2026, I have been a full-time research intern at the <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a>, working with <a href="https://minghuanliu.com/">Minghuan Liu</a>. I work on two projects: <a href="#manimux-project">ManiMux</a>, involving real-robot experiments and inference algorithm implementation, and <a href="#dexterous-hand-project">dexterous hand manipulation</a>.
-          </p>
-          <p>
-            From January to June 2026, I was a Test Development Engineer Intern at <a href="https://www.bytedance.com/">ByteDance</a> (Douyin R&amp;D, Live Streaming &amp; Media Stream), where I worked on LLM-powered QA efficiency tools.
-          </p>
-          <nav class="profile-links" aria-label="Profile links">
-            <a href="mailto:23300240019@m.fudan.edu.cn">Email</a>
-            <a href="data/CV_en.pdf?v=753bcc27a5ce">CV (EN)</a>
-            <a href="data/CV_zh.pdf?v=077c9cdfa6cc">CV (中文)</a>
-            <a href="https://scholar.google.com/citations?user=V7qCKd0AAAAJ">Google Scholar</a>
-            <a href="https://github.com/16yunH">GitHub</a>
-            <a href="https://orcid.org/0009-0008-5637-3064">ORCID</a>
-            <a href="https://kaggle.com/YunH16">Kaggle</a>
-          </nav>
-        </div>
-
+        <h1>Yun Hong <span lang="zh-CN">洪运</span></h1>
+        <p id="research-interests-heading">
+          I’m a computer science undergraduate at <a href="https://www.fudan.edu.cn/">Fudan University</a>
+          and a full-time research intern with <a href="https://minghuanliu.com/">Minghuan Liu</a>
+          at <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a>.
+          I study how to run and evaluate learned policies on real robots.
+        </p>
+        <nav class="profile-links" aria-label="Contact and profiles">
+          <a href="mailto:23300240019@m.fudan.edu.cn">Email</a>
+          <span class="cv-links">
+            <a href="data/CV_en.pdf?v=753bcc27a5ce" hreflang="en" aria-label="CV in English (PDF)">CV</a>
+            <span aria-hidden="true">/</span>
+            <a href="data/CV_zh.pdf?v=077c9cdfa6cc" hreflang="zh-CN" lang="zh-CN" aria-label="简历（中文 PDF）">简历</a>
+          </span>
+          <a href="https://scholar.google.com/citations?user=V7qCKd0AAAAJ" aria-label="Google Scholar">Scholar</a>
+          <a href="https://github.com/16yunH">GitHub</a>
+        </nav>
         <a class="portrait-link" href="images/photo_white.png" aria-label="View a larger portrait of Yun Hong">
           <picture>
             <source srcset="images/photo_white-720.webp" type="image/webp">
@@ -94,209 +88,123 @@
         </a>
       </header>
 
-      <section class="site-section" aria-labelledby="research-interests-heading">
-        <h2 id="research-interests-heading">Research Interests</h2>
-        <p>
-          My research interests lie in robot learning, dexterous manipulation, and the systems that support real-world robot experiments. I am particularly interested in policy inference and execution, and in building practical infrastructure for deploying and evaluating robot policies.
+      <section aria-labelledby="research-experience-heading">
+        <h2 id="research-experience-heading">Current Research</h2>
+        <article id="manimux-project">
+          <div class="entry-heading">
+            <h3><a href="https://github.com/SII-LiuLab/manimux">ManiMux</a> <span class="separator">/</span> Robot policy inference</h3>
+            <span class="date">Nov 2026 – Present</span>
+          </div>
+          <p>I run manipulation experiments on real robots and implement selected inference algorithms in ManiMux, an open-source framework for robot policy inference and experiment management.</p>
+        </article>
+        <article id="dexterous-hand-project">
+          <div class="entry-heading">
+            <h3>Dexterous hand manipulation</h3>
+            <span class="date">Nov 2026 – Present</span>
+          </div>
+          <p class="status">Early-stage research</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
+        <article>
+          <h3><a href="https://doi.org/10.1109/LRA.2026.3666393">Learning a Unified Risk Map for Autonomous Driving in Partially Observable Environments</a></h3>
+          <p>Jie Jia, Yaofeng Su, Zeyu Bao, <strong>Yun Hong</strong>, Bingzhao Gao, Zhongxue Gan, Wenchao Ding</p>
+          <p class="venue"><em>IEEE Robotics and Automation Letters</em> (RA-L), 11(4), 4457–4464, 2026</p>
+          <div class="paper-links">
+            <a href="https://doi.org/10.1109/LRA.2026.3666393">Paper</a>
+            <a href="https://arxiv.org/abs/2605.22189">arXiv</a>
+            <details>
+              <summary>My contribution</summary>
+              <p>At Fudan’s MagicLab, I helped develop a Transformer-based risk prediction framework under Wenchao Ding’s supervision. I also helped train and debug the model and verify the results.</p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section aria-labelledby="previous-research-heading">
+        <h2 id="previous-research-heading">Previous Research</h2>
+        <article>
+          <div class="entry-heading">
+            <h3>Multi-task active perception</h3>
+            <span class="date">Fall 2025</span>
+          </div>
+          <p class="affiliation">RobIn Lab, UT Austin · Research Assistant with <a href="https://junhongxu.github.io/">Junhong Xu</a></p>
+          <p>I built simulation benchmarks where robots had to infer object properties and locations. I set up training and evaluation for vision-language-action policies using imitation learning (IL), reinforcement learning (RL), and IL pretraining followed by RL fine-tuning.</p>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3>LLM reasoning, reflection, and self-correction</h3>
+            <span class="date">Sep 2024 – Jun 2025</span>
+          </div>
+          <p class="affiliation">Fudan NLP · Research Assistant with <a href="https://xuanjing-huang.github.io/">Xuanjing Huang</a></p>
+          <p>I used Llama 3.1 8B Instruct to generate self-critique data with tree search and reverse reasoning. I evaluated the methods on GSM8K.</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education &amp; Experience</h2>
+        <article>
+          <div class="entry-heading">
+            <h3><a href="https://www.fudan.edu.cn/">Fudan University</a></h3>
+            <span class="date">Sep 2023 – Present</span>
+          </div>
+          <p>B.S. candidate in Computer Science, Top-Notch Talent Experimental Program (<span lang="zh-CN">拔尖人才试验班</span>)</p>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3 id="internship-heading"><a href="https://www.bytedance.com/">ByteDance</a></h3>
+            <span class="date">Jan 2026 – Jun 2026</span>
+          </div>
+          <p>Test Development Engineer Intern, Douyin R&amp;D. I built AI tools for monitoring, checking test cases for risks, and summarizing alerts.</p>
+        </article>
+        <article>
+          <div class="entry-heading">
+            <h3><a href="https://www.utexas.edu/">The University of Texas at Austin</a></h3>
+            <span class="date">Aug 2025 – Dec 2025</span>
+          </div>
+          <p>Exchange student in Computer Science</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Selected Projects</h2>
+        <article>
+          <div class="entry-heading">
+            <h3><a href="https://github.com/16yunH/LCDP-Sim">LCDP-Sim</a> <span class="separator">/</span> Language-conditioned diffusion policy</h3>
+            <span class="date">Started Dec 2025</span>
+          </div>
+          <p>I combined CLIP with a U-Net diffusion model to predict 16-step action sequences and built a pipeline for data collection, training, and closed-loop evaluation in ManiSkill2.</p>
+        </article>
+        <p class="other-projects">Other projects
+          <a href="https://github.com/16yunH/NeuralStyle">NeuralStyle</a>
+          <a href="https://github.com/16yunH/MapNavigation">MapNavigation</a>
         </p>
       </section>
 
-      <section class="site-section" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <div class="entries">
-          <article class="entry">
-            <div class="entry-meta">
-              <h3>Fudan University</h3>
-              <p><span>Sep 2023 – Present</span></p>
-            </div>
-            <div class="entry-content">
-              <p>B.S. Candidate in Computer Science, Shanghai, China<br>Selected for the Top-Notch Talent Experimental Program in Computer Science and Technology (<span lang="zh-CN">拔尖人才试验班</span>).</p>
-              <p><strong>Average grade: 90/100</strong>.</p>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-meta">
-              <h3>UT Austin</h3>
-              <p><span>Aug 2025 – Dec 2025</span></p>
-            </div>
-            <div class="entry-content">
-              <p>Exchange Student in Computer Science, Austin, Texas, USA</p>
-              <p><strong>GPA: 4.0/4.0</strong> (13 credits); earned A grades in all four courses: machine learning, computer vision, operating systems, and probability/random processes.</p>
-              <p>Conducted multi-task active perception research at RobIn Lab under <a href="https://junhongxu.github.io/">Junhong Xu</a>, contributing to benchmark design and baseline evaluation workflows.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="site-section" aria-labelledby="research-experience-heading">
-        <h2 id="research-experience-heading">Research Experience</h2>
-        <div class="entries">
-          <article class="entry" id="manimux-project">
-            <div class="entry-meta">
-              <p><strong>Shanghai Innovation Institute</strong><br><span>Nov 2026 - Present</span></p>
-            </div>
-            <div class="entry-content">
-              <h3>ManiMux: Robot Inference Infrastructure</h3>
-              <p>Full-time Research Intern, advised by <a href="https://minghuanliu.com/">Minghuan Liu</a></p>
-              <p>Contribute to <a href="https://github.com/SII-LiuLab/manimux">ManiMux</a>, an open-source framework for real-world robot policy inference and experiment management. Conduct real-robot manipulation experiments and implement and organize code for selected inference algorithms to support their use in robot experiments.</p>
-            </div>
-          </article>
-
-          <article class="entry" id="dexterous-hand-project">
-            <div class="entry-meta">
-              <p><strong>Shanghai Innovation Institute</strong><br><span>Nov 2026 - Present</span></p>
-            </div>
-            <div class="entry-content">
-              <h3>Dexterous Hand Manipulation</h3>
-              <p>Full-time Research Intern, advised by <a href="https://minghuanliu.com/">Minghuan Liu</a></p>
-              <p>Research on dexterous hand manipulation, currently in its initial stage.</p>
-            </div>
-          </article>
-
-          <article class="entry entry--featured">
-            <div class="entry-meta">
-              <p><strong>RA-L 2026</strong></p>
-            </div>
-            <div class="entry-content">
-              <h3>Learning a Unified Risk Map for Autonomous Driving in Partially Observable Environments</h3>
-              <p>Jie Jia, Yaofeng Su, Zeyu Bao, <strong>Yun Hong</strong>, Bingzhao Gao, Zhongxue Gan, Wenchao Ding<br><em>IEEE Robotics and Automation Letters (RA-L)</em>, 11(4): 4457–4464, 2026<br><a href="https://doi.org/10.1109/LRA.2026.3666393">Paper</a> / <a href="https://arxiv.org/abs/2605.22189">arXiv</a></p>
-              <p>Contributed to the Transformer-based risk-prediction framework, model training, debugging, and result verification at MagicLab under Wenchao Ding.</p>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-meta">
-              <p><strong>UT Austin</strong><br><span>Fall 2025</span></p>
-            </div>
-            <div class="entry-content">
-              <h3>Multi-Task Active Perception for Robotic Information Gathering</h3>
-              <p>Research Assistant, advised by <a href="https://junhongxu.github.io/">Junhong Xu</a></p>
-              <p>Built multi-task partially observable simulation benchmarks with unknown object properties and spatial locations. Developed baseline training and evaluation workflows for VLA policies to study imitation learning, reinforcement learning, and IL pretraining followed by RL fine-tuning. Reviewed prior work on manipulation exploration and long-horizon POMDP benchmarks.</p>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-meta">
-              <p><strong>Fudan NLP</strong><br><span>Sep 2024 – Jun 2025</span></p>
-            </div>
-            <div class="entry-content">
-              <h3>LLM Reasoning, Reflection, and Self-Correction</h3>
-              <p>Research Assistant, advised by Prof. <a href="https://xuanjing-huang.github.io/">Xuanjing Huang</a></p>
-              <p>Constructed, evaluated, and optimized reflection datasets to improve model reasoning. Synthesized self-critic data based on Llama3.1-8b-instruct and generated diverse error-to-correct reflection trajectories. Applied tree-search and reverse-reasoning strategies; evaluated on GSM8K.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="site-section" aria-labelledby="internship-heading">
-        <h2 id="internship-heading">Internship</h2>
-        <div class="entries">
-          <article class="entry">
-            <div class="entry-meta">
-              <h3>ByteDance</h3>
-              <p><span>Jan 2026 – Jun 2026</span></p>
-            </div>
-            <div class="entry-content">
-              <p>Test Development Engineer Intern, Douyin R&amp;D, Live Streaming &amp; Media Stream, Shanghai</p>
-              <p>Developed three AI-assisted QA tools for routine monitoring, test-case risk checking, and alert summarization. Refactored and expanded internal inspection and test cases, improving monitoring accuracy from 89% to 100% and coverage from 95% to 98% within the evaluated scope.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="site-section" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Projects</h2>
-        <div class="entries">
-          <article class="entry">
-            <div class="entry-meta">
-              <p><strong>LCDP-Sim</strong><br><span>Started Dec 2025</span></p>
-            </div>
-            <div class="entry-content">
-              <h3><a href="https://github.com/16yunH/LCDP-Sim">Language-Conditioned Diffusion Policy for Robotic Control</a></h3>
-              <p>Built an end-to-end Vision-Language-Action system using diffusion policy. Integrated CLIP encoder and U-Net DDPM/DDIM architecture for high-fidelity action generation. Implemented 16-step action chunking with a full ManiSkill2 data-train-eval pipeline.</p>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-meta">
-              <p><strong>MapNavigation</strong><br><span>Started Dec 2024</span></p>
-            </div>
-            <div class="entry-content">
-              <h3><a href="https://github.com/16yunH/MapNavigation">Route Planning and Navigation System</a></h3>
-              <p>Combined OpenStreetMap with Gaode Maps API for route planning and location search. Implemented hybrid point selection, detailed route display, and multi-road-type support with speed constraints.</p>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-meta">
-              <p><strong>NeuralStyle</strong><br><span>Started Jun 2025</span></p>
-            </div>
-            <div class="entry-content">
-              <h3><a href="https://github.com/16yunH/NeuralStyle">Modular Neural Style Transfer Toolkit</a></h3>
-              <p>Developed a modular Python toolkit for neural style transfer with strong maintainability. Built batch processing and a configurable training pipeline for reproducible experiments. Provided an interactive web interface for in-browser stylization.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="site-section" aria-labelledby="skills-heading">
-        <h2 id="skills-heading">Skills</h2>
-        <dl class="detail-list">
-          <div>
-            <dt>Machine Learning</dt>
-            <dd>Supervised &amp; unsupervised learning, reinforcement learning, imitation learning, model evaluation and generalization</dd>
-          </div>
-          <div>
-            <dt>Deep Learning</dt>
-            <dd>CNN/RNN/LSTM, diffusion models, spatiotemporal modeling, PyTorch-based model design, training, and fine-tuning</dd>
-          </div>
-          <div>
-            <dt>LLM &amp; Vision-Language</dt>
-            <dd>LLaMA series fine-tuning, VLA models, reasoning and reflection mechanism design</dd>
-          </div>
-          <div>
-            <dt>Robotics &amp; Perception</dt>
-            <dd>Active perception, multi-task POMDP, information gathering, long-horizon manipulation</dd>
-          </div>
-          <div>
-            <dt>Autonomous Driving</dt>
-            <dd>Motion planning, trajectory prediction, decision-making, risk-field modeling</dd>
-          </div>
-          <div>
-            <dt>Programming</dt>
-            <dd>C, C++, Python, LaTeX</dd>
-          </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>Chinese (native), English (fluent)</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section class="site-section" aria-labelledby="awards-heading">
-        <h2 id="awards-heading">Honors &amp; Awards</h2>
-        <dl class="detail-list">
-          <div>
-            <dt>International</dt>
-            <dd>2024: Finalist, Water, sanitation, and hygiene for the prevention and care of neglected tropical diseases (Geneva, Switzerland)</dd>
-          </div>
-          <div>
-            <dt>Domestic</dt>
-            <dd>
-              2026: National Second Prize, 3rd “Jinlingguang Cup” China Internet Innovation Competition, University Student Innovation and Entrepreneurship Commercialization Track (team project: <span lang="zh-CN">星火延生</span> / Xinghuo Yansheng)<br>
-              2026: Award recipient, Tencent Rhino-Bird Open-Source Talent Program, <a href="https://gitee.com/OpenCloudOS/contributor_rhino-bird/issues/IJV0LW#note_50748260">OpenCloudOS Security Skill issue</a> (one of three awardees)<br>
-              2025: Outstanding Work Award, The 5th Meituan Business Analysis Elite Competition<br>
-              2024: Shanghai Third Prize, China Undergraduate Mathematical Contest in Modeling (CUMCM)<br>
-              2023: Finalist, Full-stack AI development engineer skills training by NVIDIA
-            </dd>
-          </div>
-        </dl>
+      <section aria-labelledby="awards-heading">
+        <h2 id="awards-heading">Selected Honors</h2>
+        <ul class="honors">
+          <li>
+            <span class="date">2026</span>
+            <span>National Second Prize, 3rd “Jinlingguang Cup” China Internet Innovation Competition, for the team project <span lang="zh-CN">星火延生</span> (Xinghuo Yansheng)</span>
+          </li>
+          <li>
+            <span class="date">2026</span>
+            <span>Tencent Rhino-Bird Open-Source Talent Program, one of three awardees for the <a href="https://gitee.com/OpenCloudOS/contributor_rhino-bird/issues/IJV0LW#note_50748260">OpenCloudOS Security Skill issue</a></span>
+          </li>
+          <li><span class="date">2025</span><span>Outstanding Work Award, 5th Meituan Business Analysis Elite Competition</span></li>
+          <li><span class="date">2024</span><span>Shanghai Third Prize, China Undergraduate Mathematical Contest in Modeling</span></li>
+        </ul>
       </section>
 
       <footer class="site-footer">
-        <p><small>Last updated: November 24, 2026.</small></p>
-        <p><small>Website template adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</small></p>
+        <nav aria-label="Other profiles">
+          <a href="https://orcid.org/0009-0008-5637-3064">ORCID</a>
+          <a href="https://kaggle.com/YunH16">Kaggle</a>
+        </nav>
+        <p>Updated <time datetime="2026-12-12">December 12, 2026</time> · Template adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a></p>
       </footer>
     </main>
   </body>
